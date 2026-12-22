@@ -1,0 +1,10 @@
+{
+  "name": "bychess",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ByChess chess game with online matchmaking",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
+
